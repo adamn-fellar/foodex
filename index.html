@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foodex</title>
+  <meta name="description" content="Foodex: collect every local restaurant at the Jacksonville beaches and find recipes to cook at home.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Foodex</h1>
+    <p>Collect every local restaurant, one meal at a time.</p>
+  </header>
+
+  <main>
+    <section id="progress-area" aria-label="Your progress">
+      <p id="progress-text">0 of 0 tried</p>
+      <progress id="progress-bar" value="0" max="1"></progress>
+      <ul id="badges"></ul>
+    </section>
+
+    <section id="controls" aria-label="Filters">
+      <label for="cuisine-filter">Cuisine:</label>
+      <select id="cuisine-filter">
+        <option value="all">All cuisines</option>
+        <option value="American">American</option>
+        <option value="Chinese">Chinese</option>
+        <option value="Greek">Greek</option>
+        <option value="Indian">Indian</option>
+        <option value="Irish">Irish</option>
+        <option value="Italian">Italian</option>
+        <option value="Japanese">Japanese</option>
+        <option value="Mexican">Mexican</option>
+        <option value="Thai">Thai</option>
+        <option value="Vietnamese">Vietnamese</option>
+      </select>
+
+      <button id="all-btn" class="active" aria-pressed="true">All</button>
+      <button id="tried-btn" aria-pressed="false">Tried</button>
+      <button id="not-tried-btn" aria-pressed="false">Not tried</button>
+
+      <button id="pick-btn">Pick for me</button>
+      <p id="message" role="status"></p>
+    </section>
+
+    <section id="recipe"></section>
+
+    <section id="cards" aria-label="Restaurants"></section>
+  </main>
+
+  <footer>
+    <p>Recipes from <a href="https://www.themealdb.com">TheMealDB</a>.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
